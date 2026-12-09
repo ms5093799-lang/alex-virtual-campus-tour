@@ -11,3 +11,14 @@ Prospective and new students, especially those living outside Alexandria or abro
 - **Student Activities Building:** Where clubs, events and student life happen.
 - **Cafeteria:** A social spot students use daily, which shows the real campus atmosphere.
 - **Computer Labs:** Practical learning spaces for hands-on work.
+
+
+## Target Users
+- New and prospective students (local and international)
+- Parents
+- University marketing and admissions team
+
+## Benefits
+1. Lets anyone see the campus from anywhere, at any time.
+2. Saves the cost and effort of physical visits.
+3. Gives marketing data on which places students like most.
